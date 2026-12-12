@@ -1,0 +1,9 @@
+{
+  "name": "My Data Manager",
+  "short_name": "My Data",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1746a2",
+  "description": "ব্যক্তিগত তথ্য ও ডকুমেন্ট সংরক্ষণ"
+}
